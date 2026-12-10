@@ -8,7 +8,7 @@ This repository showcases my end-to-end Data Analytics projects built using real
 
 ## About Me
 
-Hi;, I'm **Sachin Saibo**.
+Hi, I'm **Sachin Saibo**.
 
 I'm passionate about transforming raw data into meaningful business insights through analytics and visualization. I enjoy solving business problems using data and continuously improving my skills in Data Analytics and Business Intelligence.
 
